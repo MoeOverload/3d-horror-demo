@@ -1,21 +1,22 @@
 [gd_scene format=3 uid="uid://dbhyvtw87k0tf"]
 
-[ext_resource type="Texture2D" uid="uid://20w8uvvc03xy" path="res://materials/Plastertype1/PaintedPlaster009_2K-JPG_Color.jpg" id="1_3g7q7"]
-[ext_resource type="Texture2D" uid="uid://djtow7q0uhi4n" path="res://materials/Plastertype1/PaintedPlaster009_2K-JPG_AmbientOcclusion.jpg" id="2_61q5b"]
-[ext_resource type="Texture2D" uid="uid://5iun1go0636r" path="res://materials/Plastertype1/PaintedPlaster009_2K-JPG_NormalGL.jpg" id="3_hjtx6"]
-[ext_resource type="Texture2D" uid="uid://l7dujwe32yqn" path="res://materials/Plastertype1/PaintedPlaster009_2K-JPG_Roughness.jpg" id="4_hjtx6"]
+[ext_resource type="Texture2D" uid="uid://bcf1r7td8jmdi" path="res://materials/plastertype3/PaintedPlaster015_2K-JPG_Color.jpg" id="1_hjtx6"]
+[ext_resource type="Texture2D" uid="uid://8i2kggk6dej5" path="res://materials/plastertype3/PaintedPlaster015_2K-JPG_AmbientOcclusion.jpg" id="2_j361o"]
+[ext_resource type="Texture2D" uid="uid://c15vk7js5tu8b" path="res://materials/plastertype3/PaintedPlaster015_2K-JPG_NormalGL.jpg" id="3_2es05"]
+[ext_resource type="Texture2D" uid="uid://book8fgeyrnpg" path="res://materials/plastertype3/PaintedPlaster015_2K-JPG_Roughness.jpg" id="4_nocc0"]
 [ext_resource type="Texture2D" uid="uid://d2njr1le5wwor" path="res://materials/woodbaseboard/Wood007_2K-JPG_Color.jpg" id="5_hjtx6"]
 [ext_resource type="Texture2D" uid="uid://dmnc2333mm6ac" path="res://materials/woodbaseboard/Wood007_2K-JPG_NormalGL.jpg" id="6_j361o"]
 [ext_resource type="Texture2D" uid="uid://biqofg3plxveq" path="res://materials/woodbaseboard/Wood007_2K-JPG_Roughness.jpg" id="7_2es05"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nqv0e"]
-albedo_color = Color(0.5529556, 0.55295557, 0.55295557, 1)
-albedo_texture = ExtResource("1_3g7q7")
-roughness_texture = ExtResource("4_hjtx6")
+albedo_color = Color(0.43137255, 0.43137255, 0.41960785, 1)
+albedo_texture = ExtResource("1_hjtx6")
+roughness_texture = ExtResource("4_nocc0")
 normal_enabled = true
-normal_texture = ExtResource("3_hjtx6")
+normal_texture = ExtResource("3_2es05")
 ao_enabled = true
-ao_texture = ExtResource("2_61q5b")
+ao_texture = ExtResource("2_j361o")
+uv1_scale = Vector3(2, 2, 2)
 
 [sub_resource type="BoxMesh" id="BoxMesh_reag0"]
 material = SubResource("StandardMaterial3D_nqv0e")
@@ -42,7 +43,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, -1.4901161e-08)
 mesh = SubResource("BoxMesh_reag0")
 
 [node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1299086375]
-visible = false
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=462579233]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.55, 1.4901161e-08)
