@@ -28,6 +28,7 @@ geometry_source_geometry_mode = 1
 geometry_source_group_name = &"navigation_source"
 agent_height = 1.8
 agent_radius = 0.4
+edge_max_error = 1.0
 
 [node name="World" type="Node3D" unique_id=1497008977]
 
