@@ -1,0 +1,149 @@
+[gd_scene format=3 uid="uid://bv7o8p6xt1lxf"]
+
+[ext_resource type="PackedScene" uid="uid://bqcsoc4af3jmi" path="res://scenes/Building1Scenes/woodfloor_1.tscn" id="1_floor"]
+[ext_resource type="PackedScene" uid="uid://dbhyvtw87k0tf" path="res://scenes/Building1Scenes/startingroomwall_1.tscn" id="2_wall"]
+[ext_resource type="PackedScene" uid="uid://dug8ledn4cl1l" path="res://scenes/Building1Scenes/transitiondoor.tscn" id="3_door"]
+[ext_resource type="PackedScene" uid="uid://vd22nik7c1n" path="res://scenes/propscenes/desk_prop_1.tscn" id="4_desk"]
+[ext_resource type="PackedScene" uid="uid://dj4j0ixowkptp" path="res://scenes/propscenes/computer_prop_1.tscn" id="5_computer"]
+[ext_resource type="PackedScene" uid="uid://b8cu6uam74a3u" path="res://scenes/propscenes/chair_prop_1.tscn" id="6_chair"]
+[ext_resource type="PackedScene" uid="uid://coxonhbu2e1ds" path="res://scenes/propscenes/shelf_prop_1.tscn" id="7_shelf"]
+
+[node name="AdminOffice" type="Node3D" unique_id=2103696262 groups=["navigation_source"]]
+
+[node name="Floors" type="Node3D" parent="." unique_id=556891282]
+
+[node name="Floor_1" parent="Floors" unique_id=1712154520 instance=ExtResource("1_floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 2)
+
+[node name="Floor_2" parent="Floors" unique_id=824775266 instance=ExtResource("1_floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 2)
+
+[node name="Floor_3" parent="Floors" unique_id=248634401 instance=ExtResource("1_floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 2)
+
+[node name="Floor_4" parent="Floors" unique_id=1600315475 instance=ExtResource("1_floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 2)
+
+[node name="Floor_5" parent="Floors" unique_id=1155594621 instance=ExtResource("1_floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0, 2)
+
+[node name="Floor_6" parent="Floors" unique_id=1487115165 instance=ExtResource("1_floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 0, 2)
+
+[node name="Floor_7" parent="Floors" unique_id=1184343489 instance=ExtResource("1_floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 6)
+
+[node name="Floor_8" parent="Floors" unique_id=608539115 instance=ExtResource("1_floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 6)
+
+[node name="Floor_9" parent="Floors" unique_id=500805558 instance=ExtResource("1_floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 6)
+
+[node name="Floor_10" parent="Floors" unique_id=660625001 instance=ExtResource("1_floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 6)
+
+[node name="Floor_11" parent="Floors" unique_id=2046400803 instance=ExtResource("1_floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0, 6)
+
+[node name="Floor_12" parent="Floors" unique_id=178496036 instance=ExtResource("1_floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 0, 6)
+
+[node name="Floor_13" parent="Floors" unique_id=607832932 instance=ExtResource("1_floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 10)
+
+[node name="Floor_14" parent="Floors" unique_id=630049212 instance=ExtResource("1_floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 10)
+
+[node name="Floor_15" parent="Floors" unique_id=42845372 instance=ExtResource("1_floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 10)
+
+[node name="Floor_16" parent="Floors" unique_id=855498102 instance=ExtResource("1_floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 10)
+
+[node name="Floor_17" parent="Floors" unique_id=1590628931 instance=ExtResource("1_floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0, 10)
+
+[node name="Floor_18" parent="Floors" unique_id=541937491 instance=ExtResource("1_floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 0, 10)
+
+[node name="Walls" type="Node3D" parent="." unique_id=619387003]
+
+[node name="North_1" parent="Walls" unique_id=1504968858 instance=ExtResource("2_wall")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+
+[node name="North_2" parent="Walls" unique_id=910254446 instance=ExtResource("2_wall")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 0)
+
+[node name="North_3" parent="Walls" unique_id=57253792 instance=ExtResource("2_wall")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 0)
+
+[node name="North_4" parent="Walls" unique_id=1791963678 instance=ExtResource("2_wall")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 0)
+
+[node name="North_5" parent="Walls" unique_id=45789507 instance=ExtResource("2_wall")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0, 0)
+
+[node name="North_6" parent="Walls" unique_id=1994932614 instance=ExtResource("2_wall")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 0, 0)
+
+[node name="South_1" parent="Walls" unique_id=516757077 instance=ExtResource("2_wall")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 12)
+
+[node name="South_2" parent="Walls" unique_id=1679956592 instance=ExtResource("2_wall")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 12)
+
+[node name="South_3" parent="Walls" unique_id=65818797 instance=ExtResource("2_wall")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 12)
+
+[node name="South_4" parent="Walls" unique_id=82119070 instance=ExtResource("2_wall")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0, 12)
+
+[node name="South_5" parent="Walls" unique_id=1845265849 instance=ExtResource("2_wall")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 0, 12)
+
+[node name="ClinicConnection" parent="Walls" unique_id=1000192516 instance=ExtResource("3_door")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 12)
+
+[node name="East_1" parent="Walls" unique_id=539845626 instance=ExtResource("2_wall")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 24, 0, 6)
+
+[node name="East_2" parent="Walls" unique_id=552625496 instance=ExtResource("2_wall")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 24, 0, 10)
+
+[node name="StairsConnection" parent="Walls" unique_id=1843719513 instance=ExtResource("3_door")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 24, 0, 2)
+
+[node name="WestClosure" parent="Walls" unique_id=754652304 instance=ExtResource("2_wall")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 10)
+
+[node name="WestClosure2" parent="Walls" unique_id=1948068145 instance=ExtResource("2_wall")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0, 0, 5.993927)
+
+[node name="OfficeFurniture" type="Node3D" parent="." unique_id=854378907]
+
+[node name="ReceptionDesk" parent="OfficeFurniture" unique_id=1979560279 instance=ExtResource("4_desk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 2.2)
+
+[node name="DeskComputer" parent="OfficeFurniture" unique_id=1655716665 instance=ExtResource("5_computer")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0.93, 2.2)
+
+[node name="DeskChair" parent="OfficeFurniture" unique_id=1935565687 instance=ExtResource("6_chair")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 3.5)
+
+[node name="RecordsShelf" parent="OfficeFurniture" unique_id=258711807 instance=ExtResource("7_shelf")]
+transform = Transform3D(-3.6199901e-06, 0, 1, 0, 1, 0, -1, 0, -3.6199901e-06, 21.5, 0, 10.7)
+
+[node name="WaitingChair" parent="OfficeFurniture" unique_id=1445136084 instance=ExtResource("6_chair")]
+transform = Transform3D(-3.6199901e-06, 0, 1, 0, 1, 0, -1, 0, -3.6199901e-06, 2.2, 0, 9.5)
+
+[node name="WaitingChair2" parent="OfficeFurniture" unique_id=1915204593 instance=ExtResource("6_chair")]
+transform = Transform3D(-3.6199901e-06, 0, 1, 0, 1, 0, -1, 0, -3.6199901e-06, 3.4, 0, 9.5)
+
+[node name="SecondaryDesk" parent="OfficeFurniture" unique_id=292710117 instance=ExtResource("4_desk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 2.2)
+
+[node name="SecondaryComputer" parent="OfficeFurniture" unique_id=974038361 instance=ExtResource("5_computer")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0.93, 2.2)
+
+[node name="SecondaryChair" parent="OfficeFurniture" unique_id=512961307 instance=ExtResource("6_chair")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 3.5)

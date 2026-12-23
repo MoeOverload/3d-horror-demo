@@ -2,7 +2,7 @@
 
 Last reviewed: 2026-12-20
 
-These findings come from static inspection of `scripts/zombie_nurse.gd`, `scripts/player.gd`, and the related scenes/configuration. Suspected items need runtime confirmation. No Godot run/import was performed for this list.
+These findings come from static inspection of `scripts/zombie_nurse.gd`, `scripts/player.gd`, and the related scenes/configuration, plus a short headless main-scene run on 2026-12-22. The headless run exited with code 0 but could not write Godot's user log. The headless editor also reported Terrain3D extension/DLL loading and editor-settings save errors. Gameplay behavior still needs in-game verification.
 
 ## Confirmed incomplete behavior in inspected code
 
@@ -36,6 +36,10 @@ The attack-area exit handler sets `CHASE` without checking the current state. Th
 
 The zombie scene connects `body_entered`/`body_exited` and filters for the `player` group. The inspected scene text does not explicitly set the attack area's collision layer/mask or monitoring value. Verify effective settings and whether the player collision body is detected at runtime.
 
+### Zombie traversal through the office doorway still needs an in-game check
+
+The world navigation mesh was rebaked to include the admin office. The bake produced disconnected navigation polygons on either side of the starting-room doorway, so a bidirectional `NavigationLink3D` was added there. A headless runtime map query returned a 20-point path from the starting area into the office through the link. Verify that the zombie follows the link correctly during gameplay.
+
 ### Player movement slowdown is physics-tick dependent
 
 The player uses `move_toward(velocity.x/z, 0, move_speed)` without multiplying the slowdown amount by `delta`. This can cause abrupt or tick-rate-dependent stopping. Verify feel at the configured physics rate.
@@ -55,5 +59,6 @@ At the last status check, Git reported a modified `.gitignore`, an untracked `ad
 - [ ] Verify the attack Area3D detects the player under current collision layers/masks.
 - [ ] Observe attack animation, cooldown, player staying in range, and player leaving/re-entering.
 - [ ] Confirm navigation path behavior at target arrival, unreachable targets, and obstacles.
+- [ ] Verify in gameplay that the zombie follows the navigation link through the starting-room doorway and into the admin office.
 - [ ] Test player stopping and stair movement across representative geometry.
 - [ ] Recheck Git status after any intentional project/tool use and identify generated files before cleanup.

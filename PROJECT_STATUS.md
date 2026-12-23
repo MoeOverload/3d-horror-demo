@@ -14,12 +14,14 @@ Last reviewed: 2026-12-20
 
 ## What exists in the project
 
-- A world scene with a `WorldEnvironment`, player instance, navigation region, assembled starting area, and one zombie nurse instance.
+- A world scene with a `WorldEnvironment`, player instance, navigation region, assembled starting area, attached admin office prototype, and one zombie nurse instance.
+- `scenes/Building1Scenes/admin_office.tscn` extends the starting room through its east doorway. The room is six 4 m panels long by three panels wide. It reuses existing floor/wall pieces and desk, computer, chair, and shelf props. It has a future stairs doorway on the east side and a future clinic doorway on the south side; schematic gameplay markers are not included.
 - Modular scenes for floors, walls, windows, pillars, a transition door, and furniture props.
 - Imported building and prop models, a zombie nurse character model, and material textures.
 - A first-person player scene with a capsule body, head/camera, camera-mounted spotlight, and stair-related raycasts.
 - A zombie scene with a `CharacterBody3D`, model and skeleton, `AnimationPlayer`, `NavigationAgent3D`, attack `Area3D`, and cooldown `Timer`.
-- A serialized navigation mesh on the world navigation region, configured to use geometry from the `navigation_source` group. The starting area is in that group.
+- A serialized navigation mesh on the world's `NavigationRegion3D`, configured to use geometry from the `navigation_source` group. The starting area and admin office are both in that group.
+- The navigation mesh has been rebaked to cover the office. A bidirectional `NavigationLink3D` bridges the baked doorway gap between the starting area and office; a runtime map query returned a path across it.
 
 ## Implemented behavior visible in game scripts
 
@@ -57,4 +59,4 @@ This is a file-based status, not a runtime verification that no behavior exists 
 
 ## Current maturity
 
-The project is an early prototype: environmental scene assembly and basic movement are present, and a single zombie has an initial navigation/state/animation scaffold. The README also describes most full survival gameplay as planned. No runtime playtest or clean import/build was performed for this status snapshot.
+The project is an early prototype: environmental scene assembly now includes the starting room and an admin office prototype, while basic movement and a single zombie's navigation/state/animation scaffold are present. A brief main-scene runtime check rendered the world; headless loading returned exit code 0. The headless editor did report Terrain3D extension/DLL loading and user editor-settings save errors, so this does not establish a clean editor import. The README describes most full survival gameplay as planned.
