@@ -1,0 +1,77 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://materials/woodbaseboard/Wood007_2K-JPG_Color.jpg" id="wood"]
+
+[sub_resource type="StandardMaterial3D" id="Top"]
+albedo_texture = ExtResource("wood")
+albedo_color = Color(0.61, 0.49, 0.34, 1)
+roughness = 0.76
+
+[sub_resource type="StandardMaterial3D" id="Steel"]
+albedo_color = Color(0.22, 0.27, 0.25, 1)
+metallic = 0.55
+roughness = 0.62
+
+[sub_resource type="BoxMesh" id="Tabletop"]
+material = SubResource("Top")
+size = Vector3(3.2, 0.12, 1.15)
+
+[sub_resource type="BoxMesh" id="Bench"]
+material = SubResource("Top")
+size = Vector3(3.2, 0.1, 0.38)
+
+[sub_resource type="BoxMesh" id="Leg"]
+material = SubResource("Steel")
+size = Vector3(0.12, 0.7, 0.12)
+
+[sub_resource type="BoxShape3D" id="TopShape"]
+size = Vector3(3.2, 0.12, 1.15)
+
+[sub_resource type="BoxShape3D" id="BenchShape"]
+size = Vector3(3.2, 0.1, 0.38)
+
+[node name="LunchTable" type="Node3D"]
+
+[node name="Top" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.76, 0)
+mesh = SubResource("Tabletop")
+
+[node name="BenchA" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.46, -0.95)
+mesh = SubResource("Bench")
+
+[node name="BenchB" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.46, 0.95)
+mesh = SubResource("Bench")
+
+[node name="Legs" type="Node3D" parent="."]
+
+[node name="Leg_L_A" type="MeshInstance3D" parent="Legs"]
+position = Vector3(-1.25, 0.35, -0.4)
+mesh = SubResource("Leg")
+
+[node name="Leg_L_B" type="MeshInstance3D" parent="Legs"]
+position = Vector3(-1.25, 0.35, 0.4)
+mesh = SubResource("Leg")
+
+[node name="Leg_R_A" type="MeshInstance3D" parent="Legs"]
+position = Vector3(1.25, 0.35, -0.4)
+mesh = SubResource("Leg")
+
+[node name="Leg_R_B" type="MeshInstance3D" parent="Legs"]
+position = Vector3(1.25, 0.35, 0.4)
+mesh = SubResource("Leg")
+
+[node name="Body" type="StaticBody3D" parent="."]
+
+[node name="Top" type="CollisionShape3D" parent="Body"]
+position = Vector3(0, 0.76, 0)
+shape = SubResource("TopShape")
+
+[node name="BenchA" type="CollisionShape3D" parent="Body"]
+position = Vector3(0, 0.46, -0.95)
+shape = SubResource("BenchShape")
+
+[node name="BenchB" type="CollisionShape3D" parent="Body"]
+position = Vector3(0, 0.46, 0.95)
+shape = SubResource("BenchShape")

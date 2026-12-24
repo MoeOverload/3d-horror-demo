@@ -1,0 +1,110 @@
+[gd_scene format=3 uid="uid://fajh175cxm1c"]
+
+[sub_resource type="StandardMaterial3D" id="Steel"]
+albedo_color = Color(0.24, 0.31, 0.3, 1)
+metallic = 0.65
+roughness = 0.58
+
+[sub_resource type="BoxMesh" id="Body"]
+material = SubResource("Steel")
+size = Vector3(3.2, 2.2, 0.7)
+
+[sub_resource type="StandardMaterial3D" id="Drawer"]
+albedo_color = Color(0.43, 0.49, 0.46, 1)
+metallic = 0.5
+roughness = 0.62
+
+[sub_resource type="BoxMesh" id="Front"]
+material = SubResource("Drawer")
+size = Vector3(1.01, 0.64, 0.045)
+
+[sub_resource type="BoxMesh" id="Handle"]
+material = SubResource("Steel")
+size = Vector3(0.36, 0.055, 0.075)
+
+[sub_resource type="BoxShape3D" id="BodyShape"]
+size = Vector3(3.2, 2.2, 0.7)
+
+[node name="MorgueStorageBank" type="Node3D" unique_id=2093805139]
+
+[node name="Body" type="MeshInstance3D" parent="." unique_id=10189670]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1, 0)
+mesh = SubResource("Body")
+
+[node name="Drawer_1_1" type="MeshInstance3D" parent="." unique_id=1663712267]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.05, 0.42, 0.365)
+mesh = SubResource("Front")
+
+[node name="Handle_1_1" type="MeshInstance3D" parent="." unique_id=1561950707]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.05, 0.54, 0.415)
+mesh = SubResource("Handle")
+
+[node name="Drawer_1_2" type="MeshInstance3D" parent="." unique_id=1440498157]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.42, 0.365)
+mesh = SubResource("Front")
+
+[node name="Handle_1_2" type="MeshInstance3D" parent="." unique_id=1635161596]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.54, 0.415)
+mesh = SubResource("Handle")
+
+[node name="Drawer_1_3" type="MeshInstance3D" parent="." unique_id=647763200]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.05, 0.42, 0.365)
+mesh = SubResource("Front")
+
+[node name="Handle_1_3" type="MeshInstance3D" parent="." unique_id=979632081]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.05, 0.54, 0.415)
+mesh = SubResource("Handle")
+
+[node name="Drawer_2_1" type="MeshInstance3D" parent="." unique_id=52656305]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.05, 1.1, 0.365)
+mesh = SubResource("Front")
+
+[node name="Handle_2_1" type="MeshInstance3D" parent="." unique_id=389938801]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.05, 1.22, 0.415)
+mesh = SubResource("Handle")
+
+[node name="Drawer_2_2" type="MeshInstance3D" parent="." unique_id=2116241890]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1, 0.365)
+mesh = SubResource("Front")
+
+[node name="Handle_2_2" type="MeshInstance3D" parent="." unique_id=699689529]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.22, 0.415)
+mesh = SubResource("Handle")
+
+[node name="Drawer_2_3" type="MeshInstance3D" parent="." unique_id=1822438364]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.05, 1.1, 0.365)
+mesh = SubResource("Front")
+
+[node name="Handle_2_3" type="MeshInstance3D" parent="." unique_id=2093626757]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.05, 1.22, 0.415)
+mesh = SubResource("Handle")
+
+[node name="Drawer_3_1" type="MeshInstance3D" parent="." unique_id=1721818043]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.05, 1.78, 0.365)
+mesh = SubResource("Front")
+
+[node name="Handle_3_1" type="MeshInstance3D" parent="." unique_id=1373391004]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.05, 1.9, 0.415)
+mesh = SubResource("Handle")
+
+[node name="Drawer_3_2" type="MeshInstance3D" parent="." unique_id=667031658]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.78, 0.365)
+mesh = SubResource("Front")
+
+[node name="Handle_3_2" type="MeshInstance3D" parent="." unique_id=1164185552]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0.415)
+mesh = SubResource("Handle")
+
+[node name="Drawer_3_3" type="MeshInstance3D" parent="." unique_id=1428135832]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.05, 1.78, 0.365)
+mesh = SubResource("Front")
+
+[node name="Handle_3_3" type="MeshInstance3D" parent="." unique_id=18909289]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.05, 1.9, 0.415)
+mesh = SubResource("Handle")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=115343478]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1375180943]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1, 0)
+shape = SubResource("BodyShape")

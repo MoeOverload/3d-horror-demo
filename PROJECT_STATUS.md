@@ -15,7 +15,7 @@ Last reviewed: 2026-12-20
 ## What exists in the project
 
 - A world scene with a `WorldEnvironment`, player instance, navigation region, assembled starting area, attached admin office prototype, and one zombie nurse instance.
-- `scenes/Building1Scenes/admin_office.tscn` extends the starting room through its east doorway. The room is six 4 m panels long by three panels wide. It reuses existing floor/wall pieces and desk, computer, chair, and shelf props. It has a future stairs doorway on the east side and a future clinic doorway on the south side; schematic gameplay markers are not included.
+- `scenes/Building1Scenes/AdminOffice/admin_office.tscn` extends the starting room through its east doorway. The room is six 4 m panels long by three panels wide. It reuses existing floor/wall pieces and desk, computer, chair, and shelf props. It has a future stairs doorway on the east side and a future clinic doorway on the south side; schematic gameplay markers are not included.
 - Modular scenes for floors, walls, windows, pillars, a transition door, and furniture props.
 - Imported building and prop models, a zombie nurse character model, and material textures.
 - A first-person player scene with a capsule body, head/camera, camera-mounted spotlight, and stair-related raycasts.

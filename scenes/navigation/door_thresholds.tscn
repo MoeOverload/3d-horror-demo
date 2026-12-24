@@ -1,0 +1,33 @@
+[gd_scene format=3]
+
+[sub_resource type="BoxShape3D" id="AcrossX"]
+size = Vector3(6, 0.2, 2)
+
+[sub_resource type="BoxShape3D" id="AcrossZ"]
+size = Vector3(2, 0.2, 6)
+
+[node name="NavigationDoorThresholds" type="Node3D" groups=["navigation_source"]]
+
+[node name="StartingLunch" type="StaticBody3D" parent="."]
+position = Vector3(-14, 0, 12.00664)
+collision_layer = 2
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="StartingLunch"]
+shape = SubResource("AcrossX")
+
+[node name="LunchMorgue" type="StaticBody3D" parent="."]
+position = Vector3(-16, 0, 36.00664)
+collision_layer = 2
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="LunchMorgue"]
+shape = SubResource("AcrossZ")
+
+[node name="ClinicMorgue" type="StaticBody3D" parent="."]
+position = Vector3(18, 0, 40)
+collision_layer = 2
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape3D" parent="ClinicMorgue"]
+shape = SubResource("AcrossX")

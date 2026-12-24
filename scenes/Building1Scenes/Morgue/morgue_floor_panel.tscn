@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://materials/morgue/institutional_tile.svg" id="tile"]
+
+[sub_resource type="StandardMaterial3D" id="TileMaterial"]
+albedo_texture = ExtResource("tile")
+roughness = 0.78
+
+[sub_resource type="BoxMesh" id="FloorMesh"]
+material = SubResource("TileMaterial")
+size = Vector3(4, 0.001, 4)
+
+[sub_resource type="BoxShape3D" id="FloorShape"]
+size = Vector3(4, 0.001, 4)
+
+[node name="MorgueFloorPanel" type="Node3D"]
+
+[node name="Floor" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.0005, 0)
+mesh = SubResource("FloorMesh")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D"]
+position = Vector3(0, -0.0005, 0)
+shape = SubResource("FloorShape")

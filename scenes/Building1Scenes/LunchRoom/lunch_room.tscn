@@ -1,0 +1,266 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/Building1Scenes/LunchRoom/lunch_floor_panel.tscn" id="floor"]
+[ext_resource type="PackedScene" path="res://scenes/Building1Scenes/LunchRoom/lunch_wall_panel.tscn" id="wall"]
+[ext_resource type="PackedScene" path="res://scenes/Building1Scenes/LunchRoom/lunch_table.tscn" id="table"]
+
+[sub_resource type="BoxShape3D" id="Jamb"]
+size = Vector3(0.93, 3, 0.4)
+
+[sub_resource type="BoxShape3D" id="Lintel"]
+size = Vector3(2.14, 0.82, 0.4)
+
+[sub_resource type="StandardMaterial3D" id="Lamp"]
+albedo_color = Color(0.85, 0.73, 0.48, 1)
+emission_enabled = true
+emission = Color(1, 0.73, 0.4, 1)
+emission_energy_multiplier = 1.5
+
+[sub_resource type="BoxMesh" id="Fixture"]
+material = SubResource("Lamp")
+size = Vector3(2.4, 0.08, 0.5)
+
+[node name="LunchRoom" type="Node3D" groups=["navigation_source"]]
+
+[node name="Floors" type="Node3D" parent="."]
+
+[node name="Walls" type="Node3D" parent="."]
+
+[node name="Tables" type="Node3D" parent="."]
+
+[node name="Lighting" type="Node3D" parent="."]
+
+[node name="Floor_2_2" parent="Floors" instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 2)
+
+[node name="Floor_2_6" parent="Floors" instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 6)
+
+[node name="Floor_2_10" parent="Floors" instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 10)
+
+[node name="Floor_2_14" parent="Floors" instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 14)
+
+[node name="Floor_2_18" parent="Floors" instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 18)
+
+[node name="Floor_2_22" parent="Floors" instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 22)
+
+[node name="Floor_2_25" parent="Floors" instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.5, 2, 0, 25)
+
+[node name="Floor_6_2" parent="Floors" instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 2)
+
+[node name="Floor_6_6" parent="Floors" instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 6)
+
+[node name="Floor_6_10" parent="Floors" instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 10)
+
+[node name="Floor_6_14" parent="Floors" instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 14)
+
+[node name="Floor_6_18" parent="Floors" instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 18)
+
+[node name="Floor_6_22" parent="Floors" instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 22)
+
+[node name="Floor_6_25" parent="Floors" instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.5, 6, 0, 25)
+
+[node name="Floor_10_2" parent="Floors" instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 2)
+
+[node name="Floor_10_6" parent="Floors" instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 6)
+
+[node name="Floor_10_10" parent="Floors" instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 10)
+
+[node name="Floor_10_14" parent="Floors" instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 14)
+
+[node name="Floor_10_18" parent="Floors" instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 18)
+
+[node name="Floor_10_22" parent="Floors" instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 22)
+
+[node name="Floor_10_25" parent="Floors" instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.5, 10, 0, 25)
+
+[node name="Floor_14_2" parent="Floors" instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 2)
+
+[node name="Floor_14_6" parent="Floors" instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 6)
+
+[node name="Floor_14_10" parent="Floors" instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 10)
+
+[node name="Floor_14_14" parent="Floors" instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 14)
+
+[node name="Floor_14_18" parent="Floors" instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 18)
+
+[node name="Floor_14_22" parent="Floors" instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 22)
+
+[node name="Floor_14_25" parent="Floors" instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.5, 14, 0, 25)
+
+[node name="Floor_18_2" parent="Floors" instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0, 2)
+
+[node name="Floor_18_6" parent="Floors" instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0, 6)
+
+[node name="Floor_18_10" parent="Floors" instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0, 10)
+
+[node name="Floor_18_14" parent="Floors" instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0, 14)
+
+[node name="Floor_18_18" parent="Floors" instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0, 18)
+
+[node name="Floor_18_22" parent="Floors" instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0, 22)
+
+[node name="Floor_18_25" parent="Floors" instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.5, 18, 0, 25)
+
+[node name="North_2" parent="Walls" instance=ExtResource("wall")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 0)
+
+[node name="North_6" parent="Walls" instance=ExtResource("wall")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 0)
+
+[node name="North_10" parent="Walls" instance=ExtResource("wall")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 0)
+
+[node name="North_14" parent="Walls" instance=ExtResource("wall")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 0)
+
+[node name="North_18" parent="Walls" instance=ExtResource("wall")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18, 0, 0)
+
+[node name="South_2" parent="Walls" instance=ExtResource("wall")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 26)
+
+[node name="South_6" parent="Walls" instance=ExtResource("wall")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 26)
+
+[node name="South_10" parent="Walls" instance=ExtResource("wall")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 26)
+
+[node name="South_14" parent="Walls" instance=ExtResource("wall")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 26)
+
+[node name="West_2" parent="Walls" instance=ExtResource("wall")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 0, 2)
+
+[node name="West_6" parent="Walls" instance=ExtResource("wall")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 0, 6)
+
+[node name="West_10" parent="Walls" instance=ExtResource("wall")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 0, 10)
+
+[node name="West_14" parent="Walls" instance=ExtResource("wall")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 0, 14)
+
+[node name="West_18" parent="Walls" instance=ExtResource("wall")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 0, 18)
+
+[node name="West_22" parent="Walls" instance=ExtResource("wall")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 0, 22)
+
+[node name="West_25" parent="Walls" instance=ExtResource("wall")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -0.5, 0, 0, 0, 0, 25)
+
+[node name="East_6" parent="Walls" instance=ExtResource("wall")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 20, 0, 6)
+
+[node name="East_10" parent="Walls" instance=ExtResource("wall")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 20, 0, 10)
+
+[node name="East_14" parent="Walls" instance=ExtResource("wall")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 20, 0, 14)
+
+[node name="East_18" parent="Walls" instance=ExtResource("wall")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 20, 0, 18)
+
+[node name="East_22" parent="Walls" instance=ExtResource("wall")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 20, 0, 22)
+
+[node name="East_25" parent="Walls" instance=ExtResource("wall")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -0.5, 0, 0, 20, 0, 25)
+
+[node name="Table_6_8" parent="Tables" instance=ExtResource("table")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 8)
+
+[node name="Table_6_17" parent="Tables" instance=ExtResource("table")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 17)
+
+[node name="Table_14_8" parent="Tables" instance=ExtResource("table")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 8)
+
+[node name="Table_14_17" parent="Tables" instance=ExtResource("table")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, 17)
+
+[node name="StartingDoorCollision" type="StaticBody3D" parent="."]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 20, 0, 2)
+
+[node name="Left" type="CollisionShape3D" parent="StartingDoorCollision"]
+position = Vector3(-1.535, 1.5, 0)
+shape = SubResource("Jamb")
+
+[node name="Right" type="CollisionShape3D" parent="StartingDoorCollision"]
+position = Vector3(1.535, 1.5, 0)
+shape = SubResource("Jamb")
+
+[node name="Lintel" type="CollisionShape3D" parent="StartingDoorCollision"]
+position = Vector3(0, 2.59, 0)
+shape = SubResource("Lintel")
+
+[node name="Fixture_5" type="MeshInstance3D" parent="Lighting"]
+position = Vector3(10, 2.9, 5)
+mesh = SubResource("Fixture")
+
+[node name="Light_5" type="OmniLight3D" parent="Lighting"]
+position = Vector3(10, 2.65, 5)
+light_color = Color(1, 0.78, 0.5, 1)
+light_energy = 1.3
+omni_range = 7.0
+
+[node name="Fixture_13" type="MeshInstance3D" parent="Lighting"]
+position = Vector3(10, 2.9, 13)
+mesh = SubResource("Fixture")
+
+[node name="Light_13" type="OmniLight3D" parent="Lighting"]
+position = Vector3(10, 2.65, 13)
+light_color = Color(1, 0.78, 0.5, 1)
+light_energy = 1.3
+omni_range = 7.0
+
+[node name="Fixture_21" type="MeshInstance3D" parent="Lighting"]
+position = Vector3(10, 2.9, 21)
+mesh = SubResource("Fixture")
+
+[node name="Light_21" type="OmniLight3D" parent="Lighting"]
+position = Vector3(10, 2.65, 21)
+light_color = Color(1, 0.78, 0.5, 1)
+light_energy = 1.3
+omni_range = 7.0
+
+[node name="RoomSign" type="Label3D" parent="."]
+position = Vector3(10, 2.1, 0.23)
+text = "DINING HALL"
+font_size = 48
+pixel_size = 0.004
+modulate = Color(0.83, 0.75, 0.56, 1)

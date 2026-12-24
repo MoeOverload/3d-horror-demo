@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://materials/lunch_room/institutional_linoleum.svg" id="tile"]
+
+[sub_resource type="StandardMaterial3D" id="Tile"]
+albedo_texture = ExtResource("tile")
+roughness = 0.7
+
+[sub_resource type="BoxMesh" id="Mesh"]
+material = SubResource("Tile")
+size = Vector3(4, 0.001, 4)
+
+[sub_resource type="BoxShape3D" id="Shape"]
+size = Vector3(4, 0.001, 4)
+
+[node name="LunchFloorPanel" type="Node3D"]
+
+[node name="Floor" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.0005, 0)
+mesh = SubResource("Mesh")
+
+[node name="Body" type="StaticBody3D" parent="."]
+
+[node name="Collision" type="CollisionShape3D" parent="Body"]
+position = Vector3(0, -0.0005, 0)
+shape = SubResource("Shape")

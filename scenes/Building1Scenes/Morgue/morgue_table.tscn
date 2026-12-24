@@ -1,0 +1,46 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="Steel"]
+albedo_color = Color(0.28, 0.34, 0.33, 1)
+metallic = 0.65
+roughness = 0.55
+
+[sub_resource type="StandardMaterial3D" id="Enamel"]
+albedo_color = Color(0.53, 0.59, 0.55, 1)
+metallic = 0.35
+roughness = 0.5
+
+[sub_resource type="BoxMesh" id="Pedestal"]
+material = SubResource("Steel")
+size = Vector3(0.72, 0.72, 1.65)
+
+[sub_resource type="BoxMesh" id="Top"]
+material = SubResource("Enamel")
+size = Vector3(1.15, 0.14, 2.4)
+
+[sub_resource type="BoxMesh" id="Inset"]
+material = SubResource("Steel")
+size = Vector3(0.86, 0.025, 2.08)
+
+[sub_resource type="BoxShape3D" id="TableShape"]
+size = Vector3(1.15, 0.86, 2.4)
+
+[node name="MorgueTable" type="Node3D"]
+
+[node name="Pedestal" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.36, 0)
+mesh = SubResource("Pedestal")
+
+[node name="Top" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.79, 0)
+mesh = SubResource("Top")
+
+[node name="Inset" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.87, 0)
+mesh = SubResource("Inset")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="."]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D"]
+position = Vector3(0, 0.43, 0)
+shape = SubResource("TableShape")

@@ -1,0 +1,247 @@
+[gd_scene format=3 uid="uid://bc1u0b0wonh3c"]
+
+[ext_resource type="Texture2D" uid="uid://d2njr1le5wwor" path="res://materials/woodbaseboard/Wood007_2K-JPG_Color.jpg" id="9_trim_color"]
+[ext_resource type="Texture2D" uid="uid://dmnc2333mm6ac" path="res://materials/woodbaseboard/Wood007_2K-JPG_NormalGL.jpg" id="10_trim_normal"]
+[ext_resource type="Texture2D" uid="uid://biqofg3plxveq" path="res://materials/woodbaseboard/Wood007_2K-JPG_Roughness.jpg" id="11_trim_roughness"]
+[ext_resource type="PackedScene" uid="uid://dug8ledn4cl1l" path="res://scenes/Building1Scenes/Shared/transitiondoor.tscn" id="door"]
+[ext_resource type="PackedScene" path="res://scenes/Building1Scenes/Clinic/clinic_floor_panel.tscn" id="floor"]
+[ext_resource type="PackedScene" path="res://scenes/Building1Scenes/Clinic/clinic_wall_panel.tscn" id="wall"]
+
+[sub_resource type="BoxShape3D" id="MorgueJambShape"]
+size = Vector3(0.93, 3, 0.4)
+
+[sub_resource type="BoxShape3D" id="MorgueLintelShape"]
+size = Vector3(2.14, 0.82, 0.4)
+
+[sub_resource type="StandardMaterial3D" id="ClinicBedFrameMaterial"]
+albedo_color = Color(0.19, 0.23, 0.22, 1)
+metallic = 0.55
+roughness = 0.72
+
+[sub_resource type="BoxMesh" id="ClinicBedFrameMesh"]
+material = SubResource("ClinicBedFrameMaterial")
+size = Vector3(1.5, 0.16, 2.45)
+
+[sub_resource type="StandardMaterial3D" id="ClinicMattressMaterial"]
+albedo_color = Color(0.58, 0.61, 0.55, 1)
+roughness = 0.98
+
+[sub_resource type="BoxMesh" id="ClinicMattressMesh"]
+material = SubResource("ClinicMattressMaterial")
+size = Vector3(1.34, 0.22, 2.25)
+
+[sub_resource type="BoxMesh" id="ClinicPillowMesh"]
+material = SubResource("ClinicMattressMaterial")
+size = Vector3(0.62, 0.14, 0.38)
+
+[sub_resource type="BoxMesh" id="ClinicBedRailMesh"]
+material = SubResource("ClinicBedFrameMaterial")
+size = Vector3(0.07, 0.28, 1.8)
+
+[sub_resource type="StandardMaterial3D" id="ClinicCabinetMaterial"]
+albedo_color = Color(0.34, 0.4, 0.36, 1)
+roughness = 0.9
+
+[sub_resource type="BoxMesh" id="ClinicCabinetMesh"]
+material = SubResource("ClinicCabinetMaterial")
+size = Vector3(1.8, 0.8, 0.42)
+
+[sub_resource type="StandardMaterial3D" id="ClinicTrimMaterial"]
+albedo_color = Color(0.6, 0.62, 0.57, 1)
+albedo_texture = ExtResource("9_trim_color")
+roughness_texture = ExtResource("11_trim_roughness")
+normal_enabled = true
+normal_texture = ExtResource("10_trim_normal")
+uv1_scale = Vector3(2, 2, 2)
+
+[sub_resource type="BoxMesh" id="ClinicCabinetDoorMesh"]
+material = SubResource("ClinicTrimMaterial")
+size = Vector3(0.82, 0.67, 0.04)
+
+[sub_resource type="BoxShape3D" id="ClinicBedCollision"]
+size = Vector3(1.5, 0.86, 2.45)
+
+[sub_resource type="BoxShape3D" id="ClinicCabinetCollision"]
+size = Vector3(1.8, 0.8, 0.42)
+
+[node name="ClinicArea" type="Node3D" unique_id=118670777 groups=["navigation_source"]]
+
+[node name="Floors" type="Node3D" parent="." unique_id=1199226557]
+
+[node name="Floor_1_1" parent="Floors" unique_id=2147036827 instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 2)
+
+[node name="Floor_1_2" parent="Floors" unique_id=529890491 instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 2)
+
+[node name="Floor_1_3" parent="Floors" unique_id=625909383 instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 2)
+
+[node name="Floor_2_1" parent="Floors" unique_id=629058390 instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 6)
+
+[node name="Floor_2_2" parent="Floors" unique_id=1406081407 instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 6)
+
+[node name="Floor_2_3" parent="Floors" unique_id=183941516 instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 6)
+
+[node name="Floor_3_1" parent="Floors" unique_id=557708088 instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 10)
+
+[node name="Floor_3_2" parent="Floors" unique_id=2058841441 instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 10)
+
+[node name="Floor_3_3" parent="Floors" unique_id=2117216288 instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 10)
+
+[node name="Floor_4_1" parent="Floors" unique_id=1191575901 instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 14)
+
+[node name="Floor_4_2" parent="Floors" unique_id=1776489807 instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 14)
+
+[node name="Floor_4_3" parent="Floors" unique_id=2004105503 instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 14)
+
+[node name="Floor_5_1" parent="Floors" unique_id=1748476833 instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 18)
+
+[node name="Floor_5_2" parent="Floors" unique_id=1205165537 instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 18)
+
+[node name="Floor_5_3" parent="Floors" unique_id=1476796391 instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 18)
+
+[node name="Floor_6_1" parent="Floors" unique_id=960359960 instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 22)
+
+[node name="Floor_6_2" parent="Floors" unique_id=1762871804 instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 22)
+
+[node name="Floor_6_3" parent="Floors" unique_id=1027684305 instance=ExtResource("floor")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 22)
+
+[node name="Walls" type="Node3D" parent="." unique_id=1714010224]
+
+[node name="West_1" parent="Walls" unique_id=713387396 instance=ExtResource("wall")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 0, 2)
+
+[node name="West_2" parent="Walls" unique_id=726086735 instance=ExtResource("wall")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 0, 6)
+
+[node name="West_3" parent="Walls" unique_id=844238755 instance=ExtResource("wall")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 0, 10)
+
+[node name="West_4" parent="Walls" unique_id=835428356 instance=ExtResource("wall")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 0, 14)
+
+[node name="MorgueConnection" parent="Walls" unique_id=386872374 instance=ExtResource("door")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 0, 18)
+
+[node name="West_6" parent="Walls" unique_id=983962312 instance=ExtResource("wall")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 0, 22)
+
+[node name="East_1" parent="Walls" unique_id=779812844 instance=ExtResource("wall")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 12, 0, 2)
+
+[node name="East_2" parent="Walls" unique_id=246158597 instance=ExtResource("wall")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 12, 0, 6)
+
+[node name="East_3" parent="Walls" unique_id=1925072618 instance=ExtResource("wall")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 12, 0, 10)
+
+[node name="East_4" parent="Walls" unique_id=1048786237 instance=ExtResource("wall")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 12, 0, 14)
+
+[node name="East_5" parent="Walls" unique_id=1365542513 instance=ExtResource("wall")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 12, 0, 18)
+
+[node name="East_6" parent="Walls" unique_id=195499406 instance=ExtResource("wall")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 12, 0, 22)
+
+[node name="South_1" parent="Walls" unique_id=1592610973 instance=ExtResource("wall")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0, 24)
+
+[node name="South_2" parent="Walls" unique_id=364007562 instance=ExtResource("wall")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 24)
+
+[node name="South_3" parent="Walls" unique_id=1978925917 instance=ExtResource("wall")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, 24)
+
+[node name="MorgueDoorCollision" type="StaticBody3D" parent="." unique_id=113125932]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 0, 18)
+
+[node name="LeftJamb" type="CollisionShape3D" parent="MorgueDoorCollision" unique_id=1285165224]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.535, 1.5, 0)
+shape = SubResource("MorgueJambShape")
+
+[node name="RightJamb" type="CollisionShape3D" parent="MorgueDoorCollision" unique_id=616000472]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.535, 1.5, 0)
+shape = SubResource("MorgueJambShape")
+
+[node name="Lintel" type="CollisionShape3D" parent="MorgueDoorCollision" unique_id=1512876488]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.59, 0)
+shape = SubResource("MorgueLintelShape")
+
+[node name="ClinicDressing" type="Node3D" parent="." unique_id=1131434412]
+
+[node name="WardBeds" type="Node3D" parent="ClinicDressing" unique_id=1882430579]
+
+[node name="BedFrameWest" type="MeshInstance3D" parent="ClinicDressing/WardBeds" unique_id=1991129987]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0.52, 12)
+mesh = SubResource("ClinicBedFrameMesh")
+
+[node name="MattressWest" type="MeshInstance3D" parent="ClinicDressing/WardBeds" unique_id=752059]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0.71, 12)
+mesh = SubResource("ClinicMattressMesh")
+
+[node name="PillowWest" type="MeshInstance3D" parent="ClinicDressing/WardBeds" unique_id=159846973]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0.9, 11.13)
+mesh = SubResource("ClinicPillowMesh")
+
+[node name="BedRailWest" type="MeshInstance3D" parent="ClinicDressing/WardBeds" unique_id=2018090590]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.25, 0.88, 12)
+mesh = SubResource("ClinicBedRailMesh")
+
+[node name="BedFrameEast" type="MeshInstance3D" parent="ClinicDressing/WardBeds" unique_id=1722703418]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0.52, 12)
+mesh = SubResource("ClinicBedFrameMesh")
+
+[node name="MattressEast" type="MeshInstance3D" parent="ClinicDressing/WardBeds" unique_id=935411091]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0.71, 12)
+mesh = SubResource("ClinicMattressMesh")
+
+[node name="PillowEast" type="MeshInstance3D" parent="ClinicDressing/WardBeds" unique_id=675730665]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0.9, 11.13)
+mesh = SubResource("ClinicPillowMesh")
+
+[node name="BedRailEast" type="MeshInstance3D" parent="ClinicDressing/WardBeds" unique_id=1552762254]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.75, 0.88, 12)
+mesh = SubResource("ClinicBedRailMesh")
+
+[node name="WallCabinet" type="MeshInstance3D" parent="ClinicDressing" unique_id=1181379702]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 2.2, 23.5)
+mesh = SubResource("ClinicCabinetMesh")
+
+[node name="WallCabinetDoorLeft" type="MeshInstance3D" parent="ClinicDressing" unique_id=1820432970]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.54, 2.2, 23.27)
+mesh = SubResource("ClinicCabinetDoorMesh")
+
+[node name="WallCabinetDoorRight" type="MeshInstance3D" parent="ClinicDressing" unique_id=327182644]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.46, 2.2, 23.27)
+mesh = SubResource("ClinicCabinetDoorMesh")
+
+[node name="FurnitureCollision" type="StaticBody3D" parent="." unique_id=662735972]
+
+[node name="WestBedCollision" type="CollisionShape3D" parent="FurnitureCollision" unique_id=1770354828]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0.43, 12)
+shape = SubResource("ClinicBedCollision")
+
+[node name="EastBedCollision" type="CollisionShape3D" parent="FurnitureCollision" unique_id=1988751848]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9, 0.43, 12)
+shape = SubResource("ClinicBedCollision")
+
+[node name="WallCabinetCollision" type="CollisionShape3D" parent="FurnitureCollision" unique_id=1529825648]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 2.2, 23.5)
+shape = SubResource("ClinicCabinetCollision")

@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://dqhupga1tp5n"]
+
+[ext_resource type="Texture2D" uid="uid://c15vk7js5tu8b" path="res://materials/plastertype3/PaintedPlaster015_2K-JPG_NormalGL.jpg" id="normal"]
+[ext_resource type="Texture2D" uid="uid://bcf1r7td8jmdi" path="res://materials/plastertype3/PaintedPlaster015_2K-JPG_Color.jpg" id="plaster"]
+[ext_resource type="Texture2D" uid="uid://book8fgeyrnpg" path="res://materials/plastertype3/PaintedPlaster015_2K-JPG_Roughness.jpg" id="roughness"]
+[ext_resource type="Texture2D" uid="uid://cwbh2axxrvpab" path="res://materials/morgue/institutional_tile.svg" id="tile"]
+
+[sub_resource type="StandardMaterial3D" id="TileMaterial"]
+albedo_color = Color(0.88, 0.96, 0.91, 1)
+albedo_texture = ExtResource("tile")
+roughness = 0.75
+uv1_scale = Vector3(1, 0.4, 1)
+
+[sub_resource type="BoxMesh" id="TileMesh"]
+material = SubResource("TileMaterial")
+size = Vector3(4, 1.6, 0.4)
+
+[sub_resource type="StandardMaterial3D" id="PlasterMaterial"]
+albedo_color = Color(0.65, 0.73, 0.68, 1)
+albedo_texture = ExtResource("plaster")
+roughness_texture = ExtResource("roughness")
+normal_enabled = true
+normal_texture = ExtResource("normal")
+
+[sub_resource type="BoxMesh" id="PlasterMesh"]
+material = SubResource("PlasterMaterial")
+size = Vector3(4, 1.4, 0.4)
+
+[sub_resource type="BoxShape3D" id="WallShape"]
+size = Vector3(4, 3, 0.4)
+
+[node name="MorgueWallPanel" type="Node3D" unique_id=656498293]
+
+[node name="Tile" type="MeshInstance3D" parent="." unique_id=1166159032]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8, 0)
+mesh = SubResource("TileMesh")
+
+[node name="Plaster" type="MeshInstance3D" parent="." unique_id=443475161]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.3, 0)
+mesh = SubResource("PlasterMesh")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=240209084]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=1211195252]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+shape = SubResource("WallShape")

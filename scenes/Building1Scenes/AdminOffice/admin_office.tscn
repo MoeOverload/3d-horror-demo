@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://bv7o8p6xt1lxf"]
 
-[ext_resource type="PackedScene" uid="uid://bqcsoc4af3jmi" path="res://scenes/Building1Scenes/woodfloor_1.tscn" id="1_floor"]
-[ext_resource type="PackedScene" uid="uid://dbhyvtw87k0tf" path="res://scenes/Building1Scenes/startingroomwall_1.tscn" id="2_wall"]
-[ext_resource type="PackedScene" uid="uid://dug8ledn4cl1l" path="res://scenes/Building1Scenes/transitiondoor.tscn" id="3_door"]
+[ext_resource type="PackedScene" uid="uid://bqcsoc4af3jmi" path="res://scenes/Building1Scenes/Shared/woodfloor_1.tscn" id="1_floor"]
+[ext_resource type="PackedScene" path="res://scenes/Building1Scenes/AdminOffice/admin_office_wall.tscn" id="2_wall"]
+[ext_resource type="PackedScene" uid="uid://dug8ledn4cl1l" path="res://scenes/Building1Scenes/Shared/transitiondoor.tscn" id="3_door"]
 [ext_resource type="PackedScene" uid="uid://vd22nik7c1n" path="res://scenes/propscenes/desk_prop_1.tscn" id="4_desk"]
 [ext_resource type="PackedScene" uid="uid://dj4j0ixowkptp" path="res://scenes/propscenes/computer_prop_1.tscn" id="5_computer"]
 [ext_resource type="PackedScene" uid="uid://b8cu6uam74a3u" path="res://scenes/propscenes/chair_prop_1.tscn" id="6_chair"]
