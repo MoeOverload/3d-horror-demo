@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://c5g7m5efhkgds" path="res://characterAssets/playerAssets/Special Task Force_AF_Helmet_01_D_baseColor.jpg" id="5_y4r1p"]
 [ext_resource type="Texture2D" uid="uid://13tatykjy44b" path="res://characterAssets/playerAssets/Special Task Force_SunGla_l_baseColor.jpg" id="6_d2wvv"]
 [ext_resource type="Texture2D" uid="uid://cwp4gjsgjd1n0" path="res://characterAssets/playerAssets/Special Task Force_SunGla_Atype_D_baseColor.jpg" id="7_3v2ag"]
+[ext_resource type="PackedScene" uid="uid://bfuoucjq8t6si" path="res://WeaponModels/test_weapon.tscn" id="8_smehm"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_wy83t"]
 radius = 0.3
@@ -4181,3 +4182,5 @@ bone_name = "hand.r"
 bone_idx = 218
 
 [node name="WeaponHolder" type="Node3D" parent="characterModel/Special Task Force/char_grp/rig/Skeleton3D/RightHandAttachment3D" unique_id=390791239]
+
+[node name="TestWeapon" parent="characterModel/Special Task Force/char_grp/rig/Skeleton3D/RightHandAttachment3D/WeaponHolder" unique_id=1576168343 instance=ExtResource("8_smehm")]
