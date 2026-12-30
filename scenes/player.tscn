@@ -8,6 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://13tatykjy44b" path="res://characterAssets/playerAssets/Special Task Force_SunGla_l_baseColor.jpg" id="6_d2wvv"]
 [ext_resource type="Texture2D" uid="uid://cwp4gjsgjd1n0" path="res://characterAssets/playerAssets/Special Task Force_SunGla_Atype_D_baseColor.jpg" id="7_3v2ag"]
 [ext_resource type="PackedScene" uid="uid://bfuoucjq8t6si" path="res://WeaponModels/test_weapon.tscn" id="8_smehm"]
+[ext_resource type="Animation" uid="uid://cp3ahf37ypu36" path="res://characterAssets/playerAssets/animations/mixamo_com.res" id="9_ur7pv"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_wy83t"]
 radius = 0.3
@@ -1267,8 +1268,15 @@ _surfaces = [{
 }]
 blend_shape_mode = 0
 
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_y4r1p"]
+_data = {
+&"pistolIdle": ExtResource("9_ur7pv")
+}
+
 [node name="Player" type="CharacterBody3D" unique_id=137209722 groups=["player"]]
 script = ExtResource("1_3vyb7")
+move_speed = null
+mouse_sensitivity = null
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=594356934]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9143933, 0)
@@ -4184,3 +4192,6 @@ bone_idx = 218
 [node name="WeaponHolder" type="Node3D" parent="characterModel/Special Task Force/char_grp/rig/Skeleton3D/RightHandAttachment3D" unique_id=390791239]
 
 [node name="TestWeapon" parent="characterModel/Special Task Force/char_grp/rig/Skeleton3D/RightHandAttachment3D/WeaponHolder" unique_id=1576168343 instance=ExtResource("8_smehm")]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1280997542]
+libraries/characterAnims = SubResource("AnimationLibrary_y4r1p")

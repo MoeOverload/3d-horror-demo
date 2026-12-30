@@ -40,7 +40,83 @@ import_script/path=""
 materials/extract=0
 materials/extract_format=0
 materials/extract_path=""
-_subresources={}
+_subresources={
+"nodes": {
+"PATH:char_grp/rig/Skeleton3D": {
+"retarget/bone_map": Object(BoneMap,
+"resource_local_to_scene": false,
+"resource_name": "",
+"profile": Object(SkeletonProfileHumanoid,
+"resource_local_to_scene": false,
+"resource_name": "",
+"root_bone": &"Root",
+"scale_base_bone": &"Hips",
+"group_size": 4,
+"bone_size": 56,
+"script": null
+),
+"bonemap": null,
+"bone_map/Root": &"c_root_master.x",
+"bone_map/Hips": &"spine_01.x",
+"bone_map/Spine": &"spine_01_ref.x",
+"bone_map/Chest": &"spine_02_ref.x",
+"bone_map/UpperChest": &"spine_03_ref.x",
+"bone_map/Neck": &"neck_ref.x",
+"bone_map/Head": &"head_ref.x",
+"bone_map/LeftEye": &"",
+"bone_map/RightEye": &"",
+"bone_map/Jaw": &"",
+"bone_map/LeftShoulder": &"shoulder_ref.l",
+"bone_map/LeftUpperArm": &"arm_ref.l",
+"bone_map/LeftLowerArm": &"forearm_ref.l",
+"bone_map/LeftHand": &"hand_ref.l",
+"bone_map/LeftThumbMetacarpal": &"thumb1_ref.l",
+"bone_map/LeftThumbProximal": &"thumb2_ref.l",
+"bone_map/LeftThumbDistal": &"thumb3_ref.l",
+"bone_map/LeftIndexProximal": &"index1_ref.l",
+"bone_map/LeftIndexIntermediate": &"index2_ref.l",
+"bone_map/LeftIndexDistal": &"index3_ref.l",
+"bone_map/LeftMiddleProximal": &"middle1_ref.l",
+"bone_map/LeftMiddleIntermediate": &"middle2_ref.l",
+"bone_map/LeftMiddleDistal": &"middle3_ref.l",
+"bone_map/LeftRingProximal": &"ring1_ref.l",
+"bone_map/LeftRingIntermediate": &"ring2_ref.l",
+"bone_map/LeftRingDistal": &"ring3_ref.l",
+"bone_map/LeftLittleProximal": &"pinky1_ref.l",
+"bone_map/LeftLittleIntermediate": &"pinky2_ref.l",
+"bone_map/LeftLittleDistal": &"pinky3_ref.l",
+"bone_map/RightShoulder": &"shoulder_ref.r",
+"bone_map/RightUpperArm": &"arm_ref.r",
+"bone_map/RightLowerArm": &"forearm_ref.r",
+"bone_map/RightHand": &"hand_ref.r",
+"bone_map/RightThumbMetacarpal": &"thumb1_ref.r",
+"bone_map/RightThumbProximal": &"thumb2_ref.r",
+"bone_map/RightThumbDistal": &"thumb3_ref.r",
+"bone_map/RightIndexProximal": &"index1_ref.r",
+"bone_map/RightIndexIntermediate": &"index2_ref.r",
+"bone_map/RightIndexDistal": &"index3_ref.r",
+"bone_map/RightMiddleProximal": &"middle1_ref.r",
+"bone_map/RightMiddleIntermediate": &"middle2_ref.r",
+"bone_map/RightMiddleDistal": &"middle3_ref.r",
+"bone_map/RightRingProximal": &"ring1_ref.r",
+"bone_map/RightRingIntermediate": &"ring2_ref.r",
+"bone_map/RightRingDistal": &"ring3_ref.r",
+"bone_map/RightLittleProximal": &"pinky1_ref.r",
+"bone_map/RightLittleIntermediate": &"pinky2_ref.r",
+"bone_map/RightLittleDistal": &"pinky3_ref.r",
+"bone_map/LeftUpperLeg": &"thigh_ref.l",
+"bone_map/LeftLowerLeg": &"leg_ref.l",
+"bone_map/LeftFoot": &"foot_ref.l",
+"bone_map/LeftToes": &"toes_ref.l",
+"bone_map/RightUpperLeg": &"thigh_ref.r",
+"bone_map/RightLowerLeg": &"leg_ref.r",
+"bone_map/RightFoot": &"foot_ref.r",
+"bone_map/RightToes": &"toes_ref.r",
+"script": null
+)
+}
+}
+}
 gltf/naming_version=2
 gltf/embedded_image_handling=1
 gltf/texture_map_mode=1

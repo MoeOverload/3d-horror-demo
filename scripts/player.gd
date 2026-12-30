@@ -28,6 +28,7 @@ var gravity: float = 9.8
 
 # Runs once when the player enters the active scene.
 func _ready() -> void:
+
 	# Locks the mouse to the game window for first-person camera control.
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 
